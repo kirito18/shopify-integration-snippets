@@ -1,0 +1,30 @@
+{
+  "id": 1234567890,
+  "email": "customer@example.com",
+  "created_at": "2026-02-15T00:00:00Z",
+  "currency": "USD",
+  "total_price": "59.99",
+  "subtotal_price": "49.99",
+  "financial_status": "paid",
+  "fulfillment_status": null,
+  "line_items": [
+    {
+      "id": 111,
+      "title": "Vitamin C Serum",
+      "quantity": 1,
+      "price": "29.99"
+    },
+    {
+      "id": 222,
+      "title": "Collagen Booster",
+      "quantity": 1,
+      "price": "20.00"
+    }
+  ],
+  "customer": {
+    "id": 501,
+    "email": "customer@example.com",
+    "first_name": "John",
+    "last_name": "Doe"
+  }
+}
